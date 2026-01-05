@@ -1,0 +1,9 @@
+namespace FbsTest;
+
+table UserData
+{
+	coin:int;
+	diamond:int;
+} 
+
+root_type UserData;
